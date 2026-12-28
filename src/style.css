@@ -1,0 +1,32 @@
+@import 'tailwindcss';
+
+@layer base {
+  body {
+    @apply min-h-screen bg-gray-50 text-gray-900 antialiased dark:bg-gray-900 dark:text-gray-100;
+  }
+
+  button,
+  select {
+    @apply cursor-pointer;
+  }
+
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-blue-600 dark:outline-blue-400;
+  }
+}
+
+@utility field {
+  @apply min-h-11 w-full rounded-lg border border-gray-400 bg-white px-3 py-2 text-base text-gray-900 dark:border-gray-500 dark:bg-gray-800 dark:text-gray-100;
+}
+
+@utility btn {
+  @apply inline-flex min-h-11 items-center justify-center rounded-lg px-4 py-2 text-sm font-semibold;
+}
+
+@utility btn-primary {
+  @apply btn bg-blue-600 text-white hover:bg-blue-700;
+}
+
+@utility btn-quiet {
+  @apply btn text-gray-700 hover:bg-gray-200 dark:text-gray-200 dark:hover:bg-gray-700;
+}
